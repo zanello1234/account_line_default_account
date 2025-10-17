@@ -1,4 +1,4 @@
-# Partner Expense Account - Odoo V18
+# Partner Expense Account - Odoo
 
 Este módulo ha sido migrado de Odoo V16 a V18 y permite establecer cuentas contables por defecto para ingresos y gastos en cada partner.
 
@@ -32,5 +32,6 @@ Este módulo ha sido migrado de Odoo V16 a V18 y permite establecer cuentas cont
    - Checkboxes para habilitar auto-actualización
 
 ## Licencia
+
 
 AGPL-3.0 or later
